@@ -16,6 +16,13 @@ docs/          Dataset and reproduction notes
 
 Large datasets, logs, experiment result folders, and compiled binaries are intentionally not kept in the GitHub-ready tree. See `docs/datasets.md`.
 
+## Related Code
+
+This implementation includes and builds on two related codebases:
+
+- `BTD/` contains bitruss decomposition code from [BIT-DT](https://github.com/HenryLimHongni/BIT-DT).
+- `ooMBEA/` contains biclique enumeration code from [cohesive_subgraph_bipartite](https://github.com/S1mpleCod/cohesive_subgraph_bipartite).
+
 ## Requirements
 
 - C++20 compiler
