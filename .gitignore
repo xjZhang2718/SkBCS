@@ -1,0 +1,42 @@
+# Build products
+build/
+build-*/
+cmake-build-*/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+skbcs
+sk_bcs
+sk_bcs_*
+
+# Generated experiment outputs
+logs/
+tau*/
+*.out
+*.err
+
+# Archives and local bundles
+*.zip
+*.tar
+*.tar.gz
+*.tar.zst
+*.7z
+
+# Local/editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+Thumbs.db
+.DS_Store
+
+# Large datasets are documented in docs/datasets.md.
+# Keep the tiny test dataset in version control.
+datasets/*
+!datasets/test1/
+!datasets/test1/**
