@@ -161,7 +161,7 @@ vector<BicliqueSeed> EnumerateBicliqueSeeds(const BipartiteGraph& g,
                                             const SearchConfig& cfg,
                                             HeuristicProfile& profile) {
     static const int BICLIQUE_BUCKET_CAP = 5;
-    static const int MIN_BICLIQUE_SEED_SIDE = 3;
+    static const int MIN_BICLIQUE_SEED_SIDE = 2;
 
     const auto localGraphStart = Clock::now();
     OoMBEALocalGraph local = BuildLocalOoMBEAGraph(g, cfg.q);
